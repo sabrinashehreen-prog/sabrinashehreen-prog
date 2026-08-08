@@ -45,7 +45,7 @@ Entry-level **IT Support**, **Helpdesk**, or **Junior SOC Analyst** roles for **
 ## 📫 Connect With Me
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/sabrina1shehreen)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:www.sabrina1shehreen@gmail.com)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:https//www.sabrina1shehreen@gmail.com)
 
 ---
 
